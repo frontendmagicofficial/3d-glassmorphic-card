@@ -35,3 +35,4 @@ No extra libraries or framework installation required! Just a modern web browser
 1. **Clone the repository:**
    ```bash
    git clone [https://github.com/frontendmagicofficial/3d-glassmorphic-card.git](https://github.com/frontendmagicofficial/3d-glassmorphic-card.git)
+   ```
