@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ultra Realistic 3D Card & Form (Bug Fixed)</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Ambient Blurred Background Orbs -->
+  <div class="bg-orb orb-left"></div>
+  <div class="bg-orb orb-right"></div>
+
+  <div class="main-container">
+    
+    <!-- 3D CARD STAGE -->
+    <div class="card-stage" id="cardStage">
+      <div class="glass-card-3d" id="glassCard">
+
+        <!-- FRONT FACE -->
+        <div class="card-face card-front">
+          <div class="card-header">
+            <!-- 3D Metallic Chip -->
+            <div class="chip-3d">
+              <div class="chip-line horizontal"></div>
+              <div class="chip-line vertical"></div>
+            </div>
+            
+            <!-- Contactless Icon -->
+            <div class="contactless-wave">
+              <span></span><span></span><span></span>
+            </div>
+            
+            <div class="brand-logo">NEXUS <span>PREMIUM</span></div>
+          </div>
+
+          <div class="card-body">
+            <div class="card-number-3d" id="displayNumber">•••• •••• •••• ••••</div>
+          </div>
+
+          <div class="card-footer">
+            <div class="holder-details">
+              <div class="detail-box">
+                <span class="label">CARD HOLDER</span>
+                <span class="val" id="displayName">ALEXANDER PIERCE</span>
+              </div>
+              <div class="detail-box">
+                <span class="label">EXPIRES</span>
+                <span class="val" id="displayExpiry">12/28</span>
+              </div>
+            </div>
+            
+            <!-- 3D Master Logo Rings -->
+            <div class="vendor-logo-3d">
+              <div class="ring-3d red-ring"></div>
+              <div class="ring-3d orange-ring"></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- BACK FACE -->
+        <div class="card-face card-back">
+          <div class="magnetic-strip"></div>
+          
+          <div class="cvv-container">
+            <span class="label">AUTHORIZED SIGNATURE</span>
+            <div class="signature-bar">
+              <span class="security-pattern">AUTHORIZED</span>
+              <span class="cvv-val" id="displayCvv">883</span>
+            </div>
+          </div>
+
+          <div class="back-notice">
+            This card is property of NEXUS BANK. If found, please return to any branch. 
+            24/7 Support: +1 (800) 555-NEXUS
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- RECESSED 3D GLASS FORM -->
+    <form class="glass-form-3d" id="formStage" onsubmit="event.preventDefault();">
+
+      <div class="input-group">
+        <label>Card Number</label>
+        <div class="input-3d-wrapper">
+          <input type="text" id="inputNumber" maxlength="19" placeholder="4532 8921 7382 9012" autocomplete="off">
+        </div>
+      </div>
+
+      <div class="input-group">
+        <label>Cardholder Name</label>
+        <div class="input-3d-wrapper">
+          <input type="text" id="inputName" maxlength="22" placeholder="Alexander Pierce" autocomplete="off">
+        </div>
+      </div>
+
+      <div class="input-row">
+        <div class="input-group">
+          <label>Expiry Date</label>
+          <div class="input-3d-wrapper">
+            <input type="text" id="inputExpiry" maxlength="5" placeholder="12/28" autocomplete="off">
+          </div>
+        </div>
+        <div class="input-group">
+          <label>CVV (Focus to Flip)</label>
+          <div class="input-3d-wrapper">
+            <input type="text" id="inputCvv" maxlength="4" placeholder="883" autocomplete="off">
+          </div>
+        </div>
+      </div>
+
+    </form>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
